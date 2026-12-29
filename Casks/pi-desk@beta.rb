@@ -1,8 +1,8 @@
 cask "pi-desk@beta" do
   arch arm: "arm64"
 
-  version "0.1.0-beta.4"
-  sha256 "4b5ef51b8618510b25e0d8b32ed3f0652d64ea4d64886a2e58705a27ec7ef4d2"
+  version "0.1.0-beta.5"
+  sha256 "899c02223273411caabef1ef1d3fbde8234c33967dee9bfe71de8f71a5804e1a"
 
   url "https://github.com/alxndrbauer/pi-desk/releases/download/v#{version}/Pi-Desk-macos-#{arch}.zip",
       verified: "github.com/alxndrbauer/pi-desk/"
